@@ -586,3 +586,5 @@ sup { font-size: .74em; line-height: 0; vertical-align: .31em; }
   opacity: 0;
   pointer-events: none;
 }
+
+.paper-note { margin: .35rem 0 0; font-size: .875rem; line-height: 1.6; color: var(--muted); text-align: center; }
